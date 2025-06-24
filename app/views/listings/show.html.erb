@@ -2,3 +2,4 @@
 
 <%= link_to "Back", listings_path %>
 <%= link_to "Edit", edit_listing_path(@listing) %>
+<%= button_to "Delete", @product, method: :delete, data: { turbo_confirm: "Are you sure?" } %>

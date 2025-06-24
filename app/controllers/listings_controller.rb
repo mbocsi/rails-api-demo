@@ -1,5 +1,5 @@
 class ListingsController < ApplicationController
-  before_action :set_listing, only: %i[ show edit update ]
+  before_action :set_listing, only: %i[ show edit update destroy ]
 
   def index
     @listings = Listing.all
@@ -30,6 +30,11 @@ class ListingsController < ApplicationController
     else
       render :edit, status: :unprocessable_entity
     end
+  end
+
+  def destroy
+    @listing.destroy
+    redirect_to listings_path
   end
 
   private
