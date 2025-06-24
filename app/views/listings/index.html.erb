@@ -1,0 +1,11 @@
+<h1>Listings</h1>
+
+<%= link_to "New Listing", new_listing_path %>
+
+<div id="listings">
+  <% @listings.each do |listing| %>
+    <div>
+        <%= link_to listing.name, listing %>
+    </div>
+  <% end %>
+</div>

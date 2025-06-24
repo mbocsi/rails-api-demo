@@ -1,0 +1,19 @@
+<%= form_with model: listing do |form| %>
+    <div>
+        <%= form.label :name %>
+        <%= form.text_field :name %>
+    </div>
+
+    <div>
+        <%= form.label :userId %>
+        <%= form.text_field :userId %>
+    </div>
+    <div>
+        <%= form.label :askingPrice %>
+        <%= form.text_field :askingPrice %>
+    </div>
+
+    <div>
+        <%= form.submit %>
+    </div>
+<% end %>
